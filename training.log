@@ -1,0 +1,29 @@
+2026-06-22 23:34:31,725 - INFO - Data shape: (11162, 17)
+2026-06-22 23:34:31,735 - INFO - Missing values: Series([], dtype: int64)
+2026-06-22 23:34:31,746 - INFO - Duplicated rows: 0
+2026-06-22 23:34:31,748 - INFO - Features shape: (11162, 16)
+2026-06-22 23:34:31,750 - INFO - Target distribution: deposit
+0    0.52616
+1    0.47384
+Name: proportion, dtype: float64
+2026-06-22 23:34:31,763 - INFO - Starting MLflow
+2026-06-22 23:34:33,034 - INFO - Accuracy: 0.8648
+2026-06-22 23:34:33,034 - INFO - Precision: 0.8381
+2026-06-22 23:34:33,034 - INFO - Recall: 0.8856
+2026-06-22 23:34:33,034 - INFO - F1: 0.8612
+2026-06-22 23:34:33,034 - INFO - ROC-AUC: 0.9272
+2026-06-22 23:34:33,034 - INFO - Classification Report: 
+              precision    recall  f1-score   support
+
+           0       0.89      0.85      0.87      1175
+           1       0.84      0.89      0.86      1058
+
+    accuracy                           0.86      2233
+   macro avg       0.86      0.87      0.86      2233
+weighted avg       0.87      0.86      0.86      2233
+
+2026-06-22 23:34:33,035 - INFO - Confusion Matrix:
+[[994 181]
+ [121 937]]
+2026-06-22 23:34:36,712 - INFO - Model saved to model.joblib
+2026-06-22 23:34:38,321 - INFO - Summary shap plot saved as shap_summary_plot

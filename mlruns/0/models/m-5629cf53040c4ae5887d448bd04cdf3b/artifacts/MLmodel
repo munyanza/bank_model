@@ -1,0 +1,23 @@
+artifact_path: /home/munyanza/Documents/_MODELS_/Bank/mlruns/0/models/m-5629cf53040c4ae5887d448bd04cdf3b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-5629cf53040c4ae5887d448bd04cdf3b
+model_size_bytes: 307342
+model_uuid: m-5629cf53040c4ae5887d448bd04cdf3b
+prompts: null
+run_id: dde31c2339fa406aa88ab69b1f916699
+utc_time_created: '2026-06-22 20:33:36.004423'

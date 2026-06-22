@@ -1,0 +1,6 @@
+file_path: "/home/munyanza/Documents/_MODELS_/Bank/data/bank.csv"
+target: "deposit"
+random_state: 42
+test_size: 0.2
+model_save_path: "model.joblib"
+n_estimators: 100
